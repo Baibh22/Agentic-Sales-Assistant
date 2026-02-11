@@ -1,0 +1,13 @@
+Lead Name,Contact Status,Last Contacted Date,Deal Value,Stage,Converted (Yes/No)
+Acme Corp,Contacted,2026-02-10,25000,Proposal,No
+Beta Logistics,No Response,2026-01-20,18000,Qualification,No
+Cedar Health,New,,12000,Prospecting,No
+Delta Retail,Contacted,2026-02-04,40000,Negotiation,No
+Echo Finance,Contacted,2026-02-07,30000,Proposal,No
+Futura Energy,Closed,2026-01-30,60000,Closed Won,Yes
+Gamma Foods,Closed,2026-01-25,15000,Closed Lost,No
+Horizon Media,Contacted,2026-02-01,22000,Qualification,No
+Ion Systems,New,2026-02-11,9000,Prospecting,No
+Juniper AI,Contacted,2026-01-15,75000,Proposal,No
+Keystone Labs,Contacted,2026-02-03,52000,Negotiation,No
+Lumen Travel,Contacted,2026-02-06,11000,Qualification,No

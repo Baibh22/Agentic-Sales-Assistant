@@ -1,0 +1,57 @@
+{
+  "result": {
+    "criteria": "Open leads with no contact date OR last contact >= min_days_since_contact",
+    "follow_up_count": 6,
+    "min_days_since_contact": 7
+  },
+  "rows": [
+    {
+      "Contact Status": "New",
+      "Days Since Contact": "",
+      "Deal Value": 12000.0,
+      "Last Contacted Date": "",
+      "Lead Name": "Cedar Health",
+      "Stage": "Prospecting"
+    },
+    {
+      "Contact Status": "Contacted",
+      "Days Since Contact": 27,
+      "Deal Value": 75000.0,
+      "Last Contacted Date": "2026-01-15",
+      "Lead Name": "Juniper AI",
+      "Stage": "Proposal"
+    },
+    {
+      "Contact Status": "No Response",
+      "Days Since Contact": 22,
+      "Deal Value": 18000.0,
+      "Last Contacted Date": "2026-01-20",
+      "Lead Name": "Beta Logistics",
+      "Stage": "Qualification"
+    },
+    {
+      "Contact Status": "Contacted",
+      "Days Since Contact": 10,
+      "Deal Value": 22000.0,
+      "Last Contacted Date": "2026-02-01",
+      "Lead Name": "Horizon Media",
+      "Stage": "Qualification"
+    },
+    {
+      "Contact Status": "Contacted",
+      "Days Since Contact": 8,
+      "Deal Value": 52000.0,
+      "Last Contacted Date": "2026-02-03",
+      "Lead Name": "Keystone Labs",
+      "Stage": "Negotiation"
+    },
+    {
+      "Contact Status": "Contacted",
+      "Days Since Contact": 7,
+      "Deal Value": 40000.0,
+      "Last Contacted Date": "2026-02-04",
+      "Lead Name": "Delta Retail",
+      "Stage": "Negotiation"
+    }
+  ]
+}
